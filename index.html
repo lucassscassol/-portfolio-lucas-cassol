@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas Cassol dos Santos — Portfólio</title>
+
+    <!-- Google Fonts: Syne para títulos (impacto visual) e DM Sans para corpo (leitura) -->
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+
+    <!-- Folha de estilos principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =============================================
+         ORBS DE LUZ — Decoração de fundo ambiente
+    ============================================= -->
+    <div class="glow-orb glow-1"></div>
+    <div class="glow-orb glow-2"></div>
+    <div class="glow-orb glow-3"></div>
+
+    <!-- =============================================
+         MODAL DE CONFIRMAÇÃO — Exibido após envio do formulário
+    ============================================= -->
+    <div id="modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-box">
+            <div class="modal-icon">✓</div>
+            <h3>Mensagem enviada!</h3>
+            <p>Obrigado pelo contato. Retornarei em breve.</p>
+            <button id="btnFecharModal" class="btn-modal-fechar">Fechar</button>
+        </div>
+    </div>
+
+    <!-- =============================================
+         CABEÇALHO — Menu de navegação fixo no topo
+         Usa glassmorphism (fundo semi-transparente + blur)
+    ============================================= -->
+    <header id="header">
+        <!-- Logotipo abreviado -->
+        <a href="#inicio" class="logo">LC<span>.</span></a>
+
+        <!-- Navegação principal — âncoras para as 4 seções obrigatórias (Single Page) -->
+        <nav id="nav">
+            <a href="#sobre">sobre</a>
+            <a href="#formacao">formação</a>
+            <a href="#portfolio">portfólio</a>
+            <a href="#contato">contato</a>
+        </nav>
+
+        <!-- Controles do cabeçalho -->
+        <div class="header-controls">
+            <!-- Botão para alternar entre tema claro e escuro (manipulado via JavaScript) -->
+            <button id="btnTema" class="btn-tema" title="Alternar tema" aria-label="Alternar tema claro/escuro">
+                ☀
+            </button>
+
+            <!-- Botão hamburguer — visível apenas em telas pequenas (CSS + JavaScript) -->
+            <button id="btnMenu" class="btn-hamburger" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- =============================================
+         CONTEÚDO PRINCIPAL
+    ============================================= -->
+    <main>
+
+        <!-- ==========================================
+             HERO — Apresentação inicial em destaque
+        ========================================== -->
+        <section class="hero" id="inicio">
+            <div class="hero-tag">Disponível para projetos</div>
+
+            <!-- Nome em destaque tipográfico com gradiente na última parte -->
+            <h1>Lucas<br>Cassol<br><em>Santos.</em></h1>
+
+            <p class="hero-desc">
+                Estudante de Ciência da Computação com paixão por engenharia e tecnologia.
+                Construindo na interseção entre software e o mundo físico.
+            </p>
+
+            <!-- Chamadas para ação -->
+            <div class="hero-cta">
+                <a href="#contato" class="btn-primary">Entrar em contato →</a>
+                <a href="#portfolio" class="btn-ghost">Ver projetos</a>
+            </div>
+
+            <!-- Estatísticas pessoais em destaque -->
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-num">19<span>.</span></div>
+                    <div class="stat-label">Anos de idade</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">3<span>+</span></div>
+                    <div class="stat-label">Ferramentas dominadas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">2<span>x</span></div>
+                    <div class="stat-label">Idiomas</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SEÇÃO 01 — SOBRE MIM
+             Informações pessoais em grid de cards temáticos
+        ========================================== -->
+        <section class="section" id="sobre">
+            <!-- Cabeçalho da seção com numeração e linha decorativa -->
+            <div class="section-header">
+                <span class="section-num">01</span>
+                <h2 class="section-title">Sobre mim</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Grid 2x2 — cada card representa um aspecto da personalidade -->
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon icon-blue">🚀</div>
+                    <h3>Tecnologia & Código</h3>
+                    <p>Transformei curiosidade em carreira. Atualmente cursando Ciência da Computação e explorando os limites do que é possível construir.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon icon-amber">🏎️</div>
+                    <h3>Paixão por Motores</h3>
+                    <p>Onde software encontra a engenharia mecânica. Meu objetivo é aplicar o poder do código para inovar no mundo dos motores.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon icon-teal">🧠</div>
+                    <h3>Mente & Corpo</h3>
+                    <p>Filosofia do equilíbrio: uma mente afiada precisa de um corpo ativo. Exercito físico e mentalmente para manter a alta performance.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon icon-purple">🌐</div>
+                    <h3>Comunicação Global</h3>
+                    <p>Fluente em Inglês, capaz de colaborar e consumir conteúdo técnico diretamente na fonte, sem barreiras de idioma.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SEÇÃO 02 — FORMAÇÃO
+             Cursos, idiomas e certificações em lista estilizada
+        ========================================== -->
+        <section class="section" id="formacao">
+            <div class="section-header">
+                <span class="section-num">02</span>
+                <h2 class="section-title">Formação</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Cada item tem: ponto colorido, texto e badge de status -->
+            <div class="formation-list">
+                <div class="formation-item">
+                    <div class="formation-dot"></div>
+                    <div class="formation-content">
+                        <strong>Ciência da Computação</strong>
+                        <span>Graduação em andamento — UNINTER</span>
+                    </div>
+                    <span class="formation-badge badge-blue">Em curso</span>
+                </div>
+
+                <div class="formation-item">
+                    <div class="formation-dot"></div>
+                    <div class="formation-content">
+                        <strong>Língua Inglesa</strong>
+                        <span>Fluente — leitura, escrita e conversação</span>
+                    </div>
+                    <span class="formation-badge badge-teal">Fluente</span>
+                </div>
+
+                <div class="formation-item">
+                    <div class="formation-dot"></div>
+                    <div class="formation-content">
+                        <strong>Excel Avançado · Power BI · Informática</strong>
+                        <span>Cursos complementares de análise de dados</span>
+                    </div>
+                    <span class="formation-badge badge-amber">Concluído</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SEÇÃO 03 — PORTFÓLIO
+             Projetos desenvolvidos com links e tecnologias
+        ========================================== -->
+        <section class="section" id="portfolio">
+            <div class="section-header">
+                <span class="section-num">03</span>
+                <h2 class="section-title">Portfólio</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!--sa Card de projeto: preview visual + descrição + tags de tecnologia -->
+            <div class="portfolio-card">
+                <!-- Preview decorativo simulando código-fonte -->
+                <div class="portfolio-preview">
+                    <div class="preview-code">
+                        <span class="c1">&lt;!DOCTYPE</span> html&gt;<br>
+                        &lt;<span class="c2">link</span> rel="stylesheet"&gt;<br>
+                        &lt;<span class="c1">section</span> id="about"&gt;<br>
+                        &nbsp;&nbsp;&lt;<span class="c2">h2</span>&gt;Lucas Cassol&lt;/h2&gt;<br>
+                        &lt;/<span class="c1">section</span>&gt;
+                    </div>
+                </div>
+
+                <div class="portfolio-body">
+                    <!-- Tags indicando as tecnologias usadas no projeto -->
+                    <div class="portfolio-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <h3>Website Portfólio Pessoal</h3>
+                    <p>
+                        Desenvolvido do zero com HTML5, CSS3 e JavaScript puros para a disciplina
+                        de Fundamentos da Programação Web. Design responsivo com navegação por
+                        âncoras, validação de formulário, toggle de tema e animações CSS.
+                    </p>
+                    <!-- Link externo para o repositório no GitHub — abrir em nova aba -->
+                    <a href="https://github.com/seu-usuario/seu-repositorio" target="_blank" rel="noopener noreferrer" class="portfolio-link">
+                        Ver no GitHub →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SEÇÃO 04 — CONTATO
+             Formulário com validação obrigatória em JavaScript
+             e simulação de envio com modal de confirmação
+        ========================================== -->
+        <section class="section" id="contato">
+            <div class="section-header">
+                <span class="section-num">04</span>
+                <h2 class="section-title">Contato</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Layout dividido: informações à esquerda, formulário à direita -->
+            <div class="contact-wrapper">
+
+                <!-- Painel esquerdo: descrição e links diretos -->
+                <div class="contact-info">
+                    <div>
+                        <h3>Vamos construir algo juntos.</h3>
+                        <p>Estou aberto a colaborações, oportunidades de estágio e projetos interessantes. Fala comigo!</p>
+                    </div>
+                    <div class="contact-links">
+    <!-- Links de contato — dados reais do Lucas -->
+    <a href="mailto:lucassscassol@gmail.com" class="contact-link">
+        <div class="link-icon">✉</div>
+        lucassscassol@gmail.com
+    </a>
+
+    <a href="https://www.linkedin.com/in/lucas-cassol-15a8b1353/?skipRedirect=true"
+       target="_blank" rel="noopener noreferrer" class="contact-link">
+        <div class="link-icon">in</div>
+        Lucas Cassol
+    </a>
+
+    <a href="https://github.com/lucassscassol"
+       target="_blank" rel="noopener noreferrer" class="contact-link">
+        <div class="link-icon">⌥</div>
+        lucassscassol
+    </a>
+</div>
+                </div>
+
+                <!-- Painel direito: formulário de contato -->
+                <!-- novalidate desativa a validação nativa do browser — usamos a nossa em JS -->
+                <div class="contact-form">
+                    <form id="formContato" novalidate>
+
+                        <!-- Campo Nome: obrigatório -->
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome"
+                                   placeholder="Seu nome completo"
+                                   autocomplete="name">
+                            <!-- Span para exibir mensagem de erro via JavaScript -->
+                            <span class="erro" id="erroNome"></span>
+                        </div>
+
+                        <!-- Campo E-mail: obrigatório + formato válido -->
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email"
+                                   placeholder="seu@email.com"
+                                   autocomplete="email">
+                            <span class="erro" id="erroEmail"></span>
+                        </div>
+
+                        <!-- Campo Mensagem: obrigatório -->
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem"
+                                      placeholder="Como posso ajudar?"></textarea>
+                            <span class="erro" id="erroMensagem"></span>
+                        </div>
+
+                        <!-- Botão de envio: a lógica de validação está em script.js -->
+                        <button type="submit" id="btnEnviar" class="btn-send">
+                            Enviar Mensagem →
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =============================================
+         RODAPÉ
+    ============================================= -->
+    <footer>
+        <p>Feito com <span>♥</span> por Lucas Cassol dos Santos — 2025</p>
+    </footer>
+
+    <!-- JavaScript carregado no final do body para não bloquear a renderização da página -->
+    <script src="script.js"></script>
+
+</body>
+</html>
